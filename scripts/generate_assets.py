@@ -370,6 +370,9 @@ if __name__ == "__main__":
     card("card-phevy-dpi.svg", "phevy_dpi", "NETWORKING",
          ["ISP-agnostic DPI bypass for Discord on", "Windows — not a VPN, no added ping.", ""],
          ["Windows", "DPI", "Networking"], PINK)
+    card("card-phevy-battery.svg", "phevy_battery", "DESKTOP",
+         ["Battery level, remaining time and health of", "wireless mice and headsets on the Windows", "taskbar — 2.4 GHz dongle and Bluetooth."],
+         ["C++", "Win32", "Bluetooth"], CYAN)
     roadmap()
     mini_card("mini-private-vpn.svg", "Private-VPN", "VPN",
               ["OpenVPN client manager with auto-reconnect", "and AES-256-GCM authenticated encryption."],

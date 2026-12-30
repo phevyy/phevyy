@@ -23,6 +23,7 @@
   <a href="https://github.com/phevyy/ParkGuard"><img src="./assets/card-parkguard.svg" alt="ParkGuard" width="49%" /></a>
   <a href="https://github.com/phevyy/SybilShield"><img src="./assets/card-sybilshield.svg" alt="SybilShield" width="49%" /></a>
   <a href="https://github.com/phevyy/phevy_dpi"><img src="./assets/card-phevy-dpi.svg" alt="phevy_dpi" width="49%" /></a>
+  <a href="https://github.com/phevyy/phevy_battery"><img src="./assets/card-phevy-battery.svg" alt="phevy_battery" width="49%" /></a>
 </p>
 
 <h3 align="center">🔌 More Network Projects</h3>
