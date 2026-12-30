@@ -167,7 +167,7 @@ def terminal():
         ("out", [("!", C)]),
         ("out", [("interface ", K), ("Learning0/1", V)]),
         ("out", [(" description ", K), ("FortiGate | Cisco IOS | OSPF | VLAN/DTP/VTP | ACL", T)]),
-        ("out", [(" projects ", K), ("SynCore  ParkGuard  SybilShield  phevy_dpi", T)]),
+        ("out", [(" projects ", K), ("SynCore  ParkGuard  SybilShield  phevy_dpi  phevy_battery", T)]),
         ("out", [("!", C)]),
         ("out", [("router ospf ", K), ("1", V)]),
         ("out", [(" network ", K), ("curiosity 0.0.0.0 ", T), ("area ", K), ("0", V)]),
